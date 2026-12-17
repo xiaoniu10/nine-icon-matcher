@@ -1,0 +1,11 @@
+{
+ "uid": "5cc06a583aff",
+ "src": "D:\\Users\\18727\\Desktop\\PythonProject\\js--xiangmu\\四库极验\\captcha_images\\6961266252d4a021710bedde9b078792_b80f09450997417c9057608cc7caa0ed.jpg",
+ "pic_hash": "b80f09450997417c9057608cc7caa0ed",
+ "label": "bicycle",
+ "cells": [
+  7
+ ],
+ "joint_score": 5.923167,
+ "verified": false
+}

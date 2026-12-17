@@ -1,0 +1,13 @@
+{
+ "uid": "62d3d56b4ace",
+ "src": "D:\\Users\\18727\\Desktop\\PythonProject\\js--xiangmu\\四库极验\\captcha_images\\010ad2b085160f8ed34003a9d29a78fd_820f79d87d504468a971fa6617fca655.jpg",
+ "pic_hash": "820f79d87d504468a971fa6617fca655",
+ "label": "stethoscope",
+ "cells": [
+  2,
+  7,
+  9
+ ],
+ "joint_score": 4.971867,
+ "verified": false
+}

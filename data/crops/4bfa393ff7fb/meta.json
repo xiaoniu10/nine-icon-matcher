@@ -1,0 +1,13 @@
+{
+ "uid": "4bfa393ff7fb",
+ "src": "D:\\Users\\18727\\Desktop\\PythonProject\\js--xiangmu\\四库极验\\captcha_images\\875421dabb96506520466bc5ccac3065_776e0ba32b9e4abfa3d413b7c9397c8c.jpg",
+ "pic_hash": "776e0ba32b9e4abfa3d413b7c9397c8c",
+ "label": "spoon",
+ "cells": [
+  4,
+  8,
+  9
+ ],
+ "joint_score": 4.382895,
+ "verified": false
+}

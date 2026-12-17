@@ -1,0 +1,13 @@
+{
+ "uid": "965dfc7bb6bb",
+ "src": "D:\\Users\\18727\\Desktop\\PythonProject\\js--xiangmu\\四库极验\\captcha_images\\c3a4ff941fd07eb8cede1f5b22572aea_31b45b1126844bd9b3c7d8ab75f0d7d1.jpg",
+ "pic_hash": "31b45b1126844bd9b3c7d8ab75f0d7d1",
+ "label": "colored blocks",
+ "cells": [
+  1,
+  2,
+  8
+ ],
+ "joint_score": 4.739343,
+ "verified": false
+}

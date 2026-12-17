@@ -1,0 +1,11 @@
+{
+ "uid": "f2a2283870c9",
+ "src": "D:\\Users\\18727\\Desktop\\PythonProject\\js--xiangmu\\四库极验\\captcha_images\\347fd1e734081dc022167feaa15b8408_f3e62f129b3c43b68ff9cb127b0741c3.jpg",
+ "pic_hash": "f3e62f129b3c43b68ff9cb127b0741c3",
+ "label": "glasses",
+ "cells": [
+  5
+ ],
+ "joint_score": 3.595655,
+ "verified": false
+}

@@ -1,0 +1,12 @@
+{
+ "uid": "9e740c511767",
+ "src": "D:\\Users\\18727\\Desktop\\PythonProject\\js--xiangmu\\四库极验\\captcha_images\\c334eb17f7bb0ffa4bf04b8c268724d7_d4a78a27c9fb443d832761d3d175e4e9.jpg",
+ "pic_hash": "d4a78a27c9fb443d832761d3d175e4e9",
+ "label": "camera",
+ "cells": [
+  8,
+  9
+ ],
+ "joint_score": 4.652737,
+ "verified": false
+}

@@ -1,0 +1,13 @@
+{
+ "uid": "0b30df744d8f",
+ "src": "D:\\Users\\18727\\Desktop\\PythonProject\\js--xiangmu\\四库极验\\captcha_images\\d07d78322f32932404544bce9411e9d3_a1de155a2dd74699befa501337bbc5be.jpg",
+ "pic_hash": "a1de155a2dd74699befa501337bbc5be",
+ "label": "bird",
+ "cells": [
+  4,
+  5,
+  8
+ ],
+ "joint_score": 7.100819,
+ "verified": false
+}

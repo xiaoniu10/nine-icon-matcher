@@ -1,0 +1,12 @@
+{
+ "uid": "5916b2e6484b",
+ "src": "D:\\Users\\18727\\Desktop\\PythonProject\\js--xiangmu\\四库极验\\captcha_images\\cfc38386cc5838a28dea860722723efd_f63eee8f7ebb4fe1a41f2a4a9b9e20a1.jpg",
+ "pic_hash": "f63eee8f7ebb4fe1a41f2a4a9b9e20a1",
+ "label": "book",
+ "cells": [
+  8,
+  9
+ ],
+ "joint_score": 5.625402,
+ "verified": false
+}

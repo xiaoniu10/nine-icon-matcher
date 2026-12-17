@@ -1,0 +1,13 @@
+{
+ "uid": "bf7a2e00cd50",
+ "src": "D:\\Users\\18727\\Desktop\\PythonProject\\js--xiangmu\\四库极验\\captcha_images\\e4bb74998b6474cb80fae3d0c467293f_1e7c1934d89f456dbbe701fd1f9451ed.jpg",
+ "pic_hash": "1e7c1934d89f456dbbe701fd1f9451ed",
+ "label": "clock",
+ "cells": [
+  3,
+  4,
+  6
+ ],
+ "joint_score": 4.624182,
+ "verified": false
+}

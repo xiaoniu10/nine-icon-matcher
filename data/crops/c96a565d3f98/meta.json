@@ -1,0 +1,13 @@
+{
+ "uid": "c96a565d3f98",
+ "src": "D:\\Users\\18727\\Desktop\\PythonProject\\js--xiangmu\\四库极验\\captcha_images\\3d8bf9768eae57c532689d871592ca1e_9cfb53c8ab824c83bda3de55c3e34c62.jpg",
+ "pic_hash": "9cfb53c8ab824c83bda3de55c3e34c62",
+ "label": "dog",
+ "cells": [
+  1,
+  6,
+  9
+ ],
+ "joint_score": 3.221546,
+ "verified": false
+}

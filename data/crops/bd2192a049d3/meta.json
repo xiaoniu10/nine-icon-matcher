@@ -1,0 +1,12 @@
+{
+ "uid": "bd2192a049d3",
+ "src": "D:\\Users\\18727\\Desktop\\PythonProject\\js--xiangmu\\四库极验\\captcha_images\\6eb842c170fc65a250a81f0d2ae41e7b_f907677289514d34a70bd100464b84aa.jpg",
+ "pic_hash": "f907677289514d34a70bd100464b84aa",
+ "label": "backpack",
+ "cells": [
+  5,
+  6
+ ],
+ "joint_score": 3.586557,
+ "verified": false
+}

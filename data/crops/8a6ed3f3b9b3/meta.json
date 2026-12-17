@@ -1,0 +1,13 @@
+{
+ "uid": "8a6ed3f3b9b3",
+ "src": "D:\\Users\\18727\\Desktop\\PythonProject\\js--xiangmu\\四库极验\\captcha_images\\98f077232b4452ea7c3278d7470fd4c7_b0d79283916340038aec4769fd412674.jpg",
+ "pic_hash": "b0d79283916340038aec4769fd412674",
+ "label": "book",
+ "cells": [
+  2,
+  3,
+  8
+ ],
+ "joint_score": 7.888469,
+ "verified": false
+}

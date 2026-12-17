@@ -1,0 +1,12 @@
+{
+ "uid": "ea1a6e9f7b84",
+ "src": "D:\\Users\\18727\\Desktop\\PythonProject\\js--xiangmu\\四库极验\\captcha_images\\c87f48e6ca2ad57e07bf728b6b6d5d7f_9f2204d8775f4628be87de9b511316fc.jpg",
+ "pic_hash": "9f2204d8775f4628be87de9b511316fc",
+ "label": "medical equipment",
+ "cells": [
+  4,
+  5
+ ],
+ "joint_score": 3.385966,
+ "verified": false
+}

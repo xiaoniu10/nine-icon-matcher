@@ -1,0 +1,14 @@
+{
+ "uid": "e1c1637ced14",
+ "src": "D:\\Users\\18727\\Desktop\\PythonProject\\js--xiangmu\\四库极验\\captcha_images\\21cc4bd5f74df8eab719d0dcaa503020_cb1de05751a040129d7afa8f6c1bce94.jpg",
+ "pic_hash": "cb1de05751a040129d7afa8f6c1bce94",
+ "label": "traffic light",
+ "cells": [
+  2,
+  4,
+  6,
+  8
+ ],
+ "joint_score": 6.804394,
+ "verified": false
+}

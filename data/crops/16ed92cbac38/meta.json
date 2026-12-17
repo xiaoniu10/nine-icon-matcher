@@ -1,0 +1,14 @@
+{
+ "uid": "16ed92cbac38",
+ "src": "D:\\Users\\18727\\Desktop\\PythonProject\\js--xiangmu\\四库极验\\captcha_images\\b653b4909e8489483faeef464935b005_5437361975c9403f9600743ac8b76d03.jpg",
+ "pic_hash": "5437361975c9403f9600743ac8b76d03",
+ "label": "luggage",
+ "cells": [
+  5,
+  6,
+  8,
+  9
+ ],
+ "joint_score": 5.740316,
+ "verified": false
+}

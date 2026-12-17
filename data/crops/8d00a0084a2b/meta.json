@@ -1,0 +1,13 @@
+{
+ "uid": "8d00a0084a2b",
+ "src": "D:\\Users\\18727\\Desktop\\PythonProject\\js--xiangmu\\四库极验\\captcha_images\\cc1854990b58568e8bf6450b952d0860_954ddb71163a44bcab27d9450223b21e.jpg",
+ "pic_hash": "954ddb71163a44bcab27d9450223b21e",
+ "label": "umbrella",
+ "cells": [
+  3,
+  8,
+  9
+ ],
+ "joint_score": 5.68472,
+ "verified": false
+}

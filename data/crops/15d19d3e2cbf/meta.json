@@ -1,0 +1,12 @@
+{
+ "uid": "15d19d3e2cbf",
+ "src": "D:\\Users\\18727\\Desktop\\PythonProject\\js--xiangmu\\四库极验\\captcha_images\\866bdf6101a2d91d0e313e7ff0a7cad1_57e4c2810df04359a19f972d85af688d.jpg",
+ "pic_hash": "57e4c2810df04359a19f972d85af688d",
+ "label": "refrigerator",
+ "cells": [
+  3,
+  6
+ ],
+ "joint_score": 4.488781,
+ "verified": false
+}

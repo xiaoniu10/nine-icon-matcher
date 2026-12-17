@@ -1,0 +1,12 @@
+{
+ "uid": "5520ecb7da4e",
+ "src": "D:\\Users\\18727\\Desktop\\PythonProject\\js--xiangmu\\四库极验\\captcha_images\\4eab0318a5a7e0645931b9ab2451479b_17de1917ad3540be8d19489cfce6f53e.jpg",
+ "pic_hash": "17de1917ad3540be8d19489cfce6f53e",
+ "label": "mouse",
+ "cells": [
+  5,
+  9
+ ],
+ "joint_score": 4.101823,
+ "verified": false
+}

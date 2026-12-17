@@ -1,0 +1,13 @@
+{
+ "uid": "39dab97e9748",
+ "src": "D:\\Users\\18727\\Desktop\\PythonProject\\js--xiangmu\\四库极验\\captcha_images\\733bca3441bf02c4449005ced445f8cb_903021631b4641fea62dde86f13e3cb0.jpg",
+ "pic_hash": "903021631b4641fea62dde86f13e3cb0",
+ "label": "lipstick",
+ "cells": [
+  3,
+  6,
+  9
+ ],
+ "joint_score": 4.437062,
+ "verified": false
+}

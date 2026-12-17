@@ -1,0 +1,12 @@
+{
+ "uid": "119a7eb3f71d",
+ "src": "D:\\Users\\18727\\Desktop\\PythonProject\\js--xiangmu\\四库极验\\captcha_images\\71e1e3189e9e6fe09dea54740f90d2dc_bef10a03d4aa40709265c870377aabf6.jpg",
+ "pic_hash": "bef10a03d4aa40709265c870377aabf6",
+ "label": "balloons",
+ "cells": [
+  1,
+  2
+ ],
+ "joint_score": 3.76939,
+ "verified": false
+}

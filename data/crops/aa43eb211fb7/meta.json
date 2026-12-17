@@ -1,0 +1,13 @@
+{
+ "uid": "aa43eb211fb7",
+ "src": "D:\\Users\\18727\\Desktop\\PythonProject\\js--xiangmu\\四库极验\\captcha_images\\5b5bc82cb226ddaa2ac604e8d8a794e2_d8ec087d99de41b9aa2a5ec81caa2dd9.jpg",
+ "pic_hash": "d8ec087d99de41b9aa2a5ec81caa2dd9",
+ "label": "sheep",
+ "cells": [
+  1,
+  2,
+  5
+ ],
+ "joint_score": 7.324255,
+ "verified": false
+}

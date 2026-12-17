@@ -1,0 +1,11 @@
+{
+ "uid": "95c2c70a5a8e",
+ "src": "D:\\Users\\18727\\Desktop\\PythonProject\\js--xiangmu\\四库极验\\captcha_images\\0cec381198a63d431b4626f17324d9dd_9617e9eba25c406db37feac8eabbddaa.jpg",
+ "pic_hash": "9617e9eba25c406db37feac8eabbddaa",
+ "label": "keyboard",
+ "cells": [
+  8
+ ],
+ "joint_score": 3.778761,
+ "verified": false
+}

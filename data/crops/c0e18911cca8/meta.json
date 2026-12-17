@@ -1,0 +1,13 @@
+{
+ "uid": "c0e18911cca8",
+ "src": "D:\\Users\\18727\\Desktop\\PythonProject\\js--xiangmu\\四库极验\\captcha_images\\ebeddf2a8d98dfda39f8985a59c544ff_d2cffe25e3474aa29c68e18ad7c4c711.jpg",
+ "pic_hash": "d2cffe25e3474aa29c68e18ad7c4c711",
+ "label": "lion",
+ "cells": [
+  1,
+  4,
+  9
+ ],
+ "joint_score": 7.376802,
+ "verified": false
+}

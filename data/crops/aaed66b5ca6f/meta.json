@@ -1,0 +1,13 @@
+{
+ "uid": "aaed66b5ca6f",
+ "src": "D:\\Users\\18727\\Desktop\\PythonProject\\js--xiangmu\\四库极验\\captcha_images\\0ff7438fb994ccdc29dd10943abb09a6_d8bc06129d764479a0c9891b2f2d07fd.jpg",
+ "pic_hash": "d8bc06129d764479a0c9891b2f2d07fd",
+ "label": "flower",
+ "cells": [
+  1,
+  3,
+  6
+ ],
+ "joint_score": 4.710021,
+ "verified": false
+}

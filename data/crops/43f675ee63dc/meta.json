@@ -1,0 +1,14 @@
+{
+ "uid": "43f675ee63dc",
+ "src": "D:\\Users\\18727\\Desktop\\PythonProject\\js--xiangmu\\四库极验\\captcha_images\\2ea80785c30328d4c001a3bcdf1b4cef_a1fbfd552d054a34a64509a89d194b33.jpg",
+ "pic_hash": "a1fbfd552d054a34a64509a89d194b33",
+ "label": "toy blocks",
+ "cells": [
+  6,
+  7,
+  8,
+  9
+ ],
+ "joint_score": 5.526172,
+ "verified": false
+}

@@ -1,0 +1,13 @@
+{
+ "uid": "1d7279d3a1d6",
+ "src": "D:\\Users\\18727\\Desktop\\PythonProject\\js--xiangmu\\四库极验\\captcha_images\\489a4a769631f60e93b77b4e2df649e3_2503787564494c3dbf13e61f5288f755.jpg",
+ "pic_hash": "2503787564494c3dbf13e61f5288f755",
+ "label": "boat",
+ "cells": [
+  3,
+  4,
+  7
+ ],
+ "joint_score": 4.292946,
+ "verified": false
+}

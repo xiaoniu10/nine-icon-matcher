@@ -1,0 +1,14 @@
+{
+ "uid": "9c28b86e41a0",
+ "src": "D:\\Users\\18727\\Desktop\\PythonProject\\js--xiangmu\\四库极验\\captcha_images\\1d792146282ffb1c1a8f920dfe13686d_2c201b1442414d82831a8ca60aefbcba.jpg",
+ "pic_hash": "2c201b1442414d82831a8ca60aefbcba",
+ "label": "camel",
+ "cells": [
+  1,
+  4,
+  5,
+  6
+ ],
+ "joint_score": 3.819299,
+ "verified": false
+}

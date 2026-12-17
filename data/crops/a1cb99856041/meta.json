@@ -1,0 +1,11 @@
+{
+ "uid": "a1cb99856041",
+ "src": "D:\\Users\\18727\\Desktop\\PythonProject\\js--xiangmu\\四库极验\\captcha_images\\1e98c225d76cab9dce85c34eb39327b4_d056ef65107f461f9d5d8919bc31da8c.jpg",
+ "pic_hash": "d056ef65107f461f9d5d8919bc31da8c",
+ "label": "fish",
+ "cells": [
+  8
+ ],
+ "joint_score": 5.820808,
+ "verified": false
+}

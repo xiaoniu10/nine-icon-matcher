@@ -1,0 +1,12 @@
+{
+ "uid": "78f3a2215904",
+ "src": "D:\\Users\\18727\\Desktop\\PythonProject\\js--xiangmu\\四库极验\\captcha_images\\93d3f08c1bb538fc77fba99c1a5febbc_bb9fce96fc8f4f36a431e899812e66cb.jpg",
+ "pic_hash": "bb9fce96fc8f4f36a431e899812e66cb",
+ "label": "billiard balls",
+ "cells": [
+  1,
+  9
+ ],
+ "joint_score": 5.012969,
+ "verified": false
+}

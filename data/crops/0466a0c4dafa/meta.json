@@ -1,0 +1,13 @@
+{
+ "uid": "0466a0c4dafa",
+ "src": "D:\\Users\\18727\\Desktop\\PythonProject\\js--xiangmu\\四库极验\\captcha_images\\291a69a709229c75effd886c1be563fa_ecb9db0107c64f30b39685a8d2522198.jpg",
+ "pic_hash": "ecb9db0107c64f30b39685a8d2522198",
+ "label": "megaphone",
+ "cells": [
+  5,
+  6,
+  9
+ ],
+ "joint_score": 3.572712,
+ "verified": false
+}

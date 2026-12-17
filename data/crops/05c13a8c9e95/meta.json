@@ -1,0 +1,12 @@
+{
+ "uid": "05c13a8c9e95",
+ "src": "D:\\Users\\18727\\Desktop\\PythonProject\\js--xiangmu\\四库极验\\captcha_images\\812797fadd8d39ad9e424d3ff730255e_24e1fe719c7443828c39b67431399c03.jpg",
+ "pic_hash": "24e1fe719c7443828c39b67431399c03",
+ "label": "cow",
+ "cells": [
+  1,
+  8
+ ],
+ "joint_score": 3.12075,
+ "verified": false
+}

@@ -1,0 +1,12 @@
+{
+ "uid": "a7c3a05f8b4a",
+ "src": "D:\\Users\\18727\\Desktop\\PythonProject\\js--xiangmu\\四库极验\\captcha_images\\19c0ce03a213b46423001a275b129e1d_696137d095b5433eb6f913f9d7d726af.jpg",
+ "pic_hash": "696137d095b5433eb6f913f9d7d726af",
+ "label": "ambulance",
+ "cells": [
+  4,
+  9
+ ],
+ "joint_score": 6.998862,
+ "verified": false
+}

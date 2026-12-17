@@ -1,0 +1,12 @@
+{
+ "uid": "2f9805412768",
+ "src": "D:\\Users\\18727\\Desktop\\PythonProject\\js--xiangmu\\四库极验\\captcha_images\\92ab5c2973627878c31e71507ca8620a_25a3235de27b48838789dd951cc54c59.jpg",
+ "pic_hash": "25a3235de27b48838789dd951cc54c59",
+ "label": "penguin",
+ "cells": [
+  8,
+  9
+ ],
+ "joint_score": 7.75362,
+ "verified": false
+}

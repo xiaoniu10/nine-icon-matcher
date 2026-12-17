@@ -1,0 +1,14 @@
+{
+ "uid": "5e359370de9d",
+ "src": "D:\\Users\\18727\\Desktop\\PythonProject\\js--xiangmu\\四库极验\\captcha_images\\70c8ed858c2ecfc62783dd43ba77a190_150a87ed889f498794eab4659198a544.jpg",
+ "pic_hash": "150a87ed889f498794eab4659198a544",
+ "label": "railway tracks",
+ "cells": [
+  3,
+  5,
+  8,
+  9
+ ],
+ "joint_score": 5.060126,
+ "verified": false
+}

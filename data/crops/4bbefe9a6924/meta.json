@@ -1,0 +1,14 @@
+{
+ "uid": "4bbefe9a6924",
+ "src": "D:\\Users\\18727\\Desktop\\PythonProject\\js--xiangmu\\四库极验\\captcha_images\\c0e18a5915e8e49fffc5958b493ba630_205de8d05a034261b473bb4d188db423.jpg",
+ "pic_hash": "205de8d05a034261b473bb4d188db423",
+ "label": "kettle",
+ "cells": [
+  5,
+  6,
+  7,
+  8
+ ],
+ "joint_score": 5.278874,
+ "verified": false
+}

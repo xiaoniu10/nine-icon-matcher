@@ -1,0 +1,14 @@
+{
+ "uid": "a5ccb80ab6f7",
+ "src": "D:\\Users\\18727\\Desktop\\PythonProject\\js--xiangmu\\四库极验\\captcha_images\\fd1483595e0e200b718dfb3bd2ac1746_7752686563a149668e5e61d4ef706a15.jpg",
+ "pic_hash": "7752686563a149668e5e61d4ef706a15",
+ "label": "bus",
+ "cells": [
+  4,
+  5,
+  7,
+  8
+ ],
+ "joint_score": 6.479843,
+ "verified": false
+}

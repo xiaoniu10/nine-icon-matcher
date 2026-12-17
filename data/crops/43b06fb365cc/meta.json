@@ -1,0 +1,12 @@
+{
+ "uid": "43b06fb365cc",
+ "src": "D:\\Users\\18727\\Desktop\\PythonProject\\js--xiangmu\\四库极验\\captcha_images\\c66eb3378203a9b3a7bb446cfaf4da48_43298c2ddc01416f8a4e4a354285b27a.jpg",
+ "pic_hash": "43298c2ddc01416f8a4e4a354285b27a",
+ "label": "knife",
+ "cells": [
+  7,
+  9
+ ],
+ "joint_score": 4.84309,
+ "verified": false
+}

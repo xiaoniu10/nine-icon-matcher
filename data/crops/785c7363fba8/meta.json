@@ -1,0 +1,14 @@
+{
+ "uid": "785c7363fba8",
+ "src": "D:\\Users\\18727\\Desktop\\PythonProject\\js--xiangmu\\四库极验\\captcha_images\\415678f9a97341018d91b37274291675_b50ee0bb867b44e5bb86263829ecde4e.jpg",
+ "pic_hash": "b50ee0bb867b44e5bb86263829ecde4e",
+ "label": "fork",
+ "cells": [
+  6,
+  7,
+  8,
+  9
+ ],
+ "joint_score": 3.968405,
+ "verified": false
+}

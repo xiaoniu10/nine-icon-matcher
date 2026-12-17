@@ -1,0 +1,12 @@
+{
+ "uid": "e750c512b74f",
+ "src": "D:\\Users\\18727\\Desktop\\PythonProject\\js--xiangmu\\四库极验\\captcha_images\\b2d8789defa108f61bbc774b138887ca_c8ecd7079d3b4e9a89ed17b189ffaace.jpg",
+ "pic_hash": "c8ecd7079d3b4e9a89ed17b189ffaace",
+ "label": "desk",
+ "cells": [
+  2,
+  4
+ ],
+ "joint_score": 4.164116,
+ "verified": false
+}

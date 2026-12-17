@@ -1,0 +1,6 @@
+onnxruntime>=1.16
+opencv-python>=4.8
+numpy
+# 训练额外需要：
+# torch>=2.0
+# torchvision>=0.15

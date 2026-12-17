@@ -1,0 +1,13 @@
+{
+ "uid": "622631f72e1f",
+ "src": "D:\\Users\\18727\\Desktop\\PythonProject\\js--xiangmu\\四库极验\\captcha_images\\969d027d7b90d56c2187227b3b651852_e823667731364ecdbba3facc9b71f3de.jpg",
+ "pic_hash": "e823667731364ecdbba3facc9b71f3de",
+ "label": "flashlight",
+ "cells": [
+  2,
+  3,
+  4
+ ],
+ "joint_score": 4.116274,
+ "verified": false
+}

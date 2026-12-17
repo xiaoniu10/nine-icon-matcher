@@ -1,0 +1,14 @@
+{
+ "uid": "1168a0d4a51f",
+ "src": "D:\\Users\\18727\\Desktop\\PythonProject\\js--xiangmu\\四库极验\\captcha_images\\d0fcb04386ac76635c2cc5a24f1802cb_2af99150f96348d193bcbc95b2b428a9.jpg",
+ "pic_hash": "2af99150f96348d193bcbc95b2b428a9",
+ "label": "fountain",
+ "cells": [
+  1,
+  2,
+  4,
+  5
+ ],
+ "joint_score": 3.976034,
+ "verified": false
+}

@@ -1,0 +1,13 @@
+{
+ "uid": "85b3c12bf46f",
+ "src": "D:\\Users\\18727\\Desktop\\PythonProject\\js--xiangmu\\四库极验\\captcha_images\\1e298115486ac0ad79264b9bbd7f3258_3510177eded649c18316d7a9051556c1.jpg",
+ "pic_hash": "3510177eded649c18316d7a9051556c1",
+ "label": "car",
+ "cells": [
+  3,
+  4,
+  9
+ ],
+ "joint_score": 4.024191,
+ "verified": false
+}

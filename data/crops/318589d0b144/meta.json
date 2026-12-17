@@ -1,0 +1,13 @@
+{
+ "uid": "318589d0b144",
+ "src": "D:\\Users\\18727\\Desktop\\PythonProject\\js--xiangmu\\四库极验\\captcha_images\\224da8a2eaa66d04f2dec858fc53cd9d_1e9de6fbcbbe46628c0dc296f0015738.jpg",
+ "pic_hash": "1e9de6fbcbbe46628c0dc296f0015738",
+ "label": "drain",
+ "cells": [
+  3,
+  4,
+  5
+ ],
+ "joint_score": 3.708716,
+ "verified": false
+}

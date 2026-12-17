@@ -1,0 +1,12 @@
+{
+ "uid": "1a1b367ca378",
+ "src": "D:\\Users\\18727\\Desktop\\PythonProject\\js--xiangmu\\四库极验\\captcha_images\\dc978eb94f924f530769892e0f91f35e_19bc5da1f1734b46813d1fba261e202d.jpg",
+ "pic_hash": "19bc5da1f1734b46813d1fba261e202d",
+ "label": "motorcycle",
+ "cells": [
+  3,
+  4
+ ],
+ "joint_score": 7.972815,
+ "verified": false
+}

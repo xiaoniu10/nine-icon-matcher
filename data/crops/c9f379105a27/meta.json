@@ -1,0 +1,12 @@
+{
+ "uid": "c9f379105a27",
+ "src": "D:\\Users\\18727\\Desktop\\PythonProject\\js--xiangmu\\四库极验\\captcha_images\\063b71cdd6101579b54999d464023139_5b9fda6e3735457c99380273e0a5af35.jpg",
+ "pic_hash": "5b9fda6e3735457c99380273e0a5af35",
+ "label": "bowl",
+ "cells": [
+  1,
+  8
+ ],
+ "joint_score": 6.164928,
+ "verified": false
+}

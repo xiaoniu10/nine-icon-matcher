@@ -1,0 +1,13 @@
+{
+ "uid": "965dcf4d555f",
+ "src": "D:\\Users\\18727\\Desktop\\PythonProject\\js--xiangmu\\四库极验\\captcha_images\\a91021933ecc9db09b06d323e8def4cb_5a174b8a10aa45378e4097d125445605.jpg",
+ "pic_hash": "5a174b8a10aa45378e4097d125445605",
+ "label": "scissors",
+ "cells": [
+  4,
+  6,
+  7
+ ],
+ "joint_score": 4.281112,
+ "verified": false
+}

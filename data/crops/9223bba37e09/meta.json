@@ -1,0 +1,14 @@
+{
+ "uid": "9223bba37e09",
+ "src": "D:\\Users\\18727\\Desktop\\PythonProject\\js--xiangmu\\四库极验\\captcha_images\\2f674b0986c93beb436ba0a38e80f9de_f9057749242a4eeb9e91c4bfe1b74f08.jpg",
+ "pic_hash": "f9057749242a4eeb9e91c4bfe1b74f08",
+ "label": "bird",
+ "cells": [
+  1,
+  3,
+  4,
+  9
+ ],
+ "joint_score": 7.411966,
+ "verified": false
+}

@@ -1,0 +1,100 @@
+table
+picnic table
+desk
+bench
+chair
+suitcase
+luggage
+lion
+swing
+bird
+woman
+stethoscope
+ambulance
+hat
+fedora
+cap
+speaker
+audio speaker
+tiger
+hot air balloon
+balloons
+billiard balls
+pool balls
+sheep
+lamb
+fountain
+water fountain
+building
+castle
+party popper
+party horn
+megaphone
+cone
+kettle
+bowl
+boat
+knife
+colored blocks
+toy blocks
+paw print
+airplane
+car
+cat
+dog
+horse
+cow
+bicycle
+motorcycle
+train
+bus
+truck
+flower
+tree
+phone
+camera
+clock
+shoe
+umbrella
+bottle
+cup
+fork
+spoon
+book
+backpack
+bed
+sofa
+television
+computer
+keyboard
+mouse
+toilet
+sink
+refrigerator
+oven
+microwave
+apple
+banana
+orange
+pizza
+cake
+medical equipment
+person
+railway tracks
+camel
+penguin
+deer
+monkey
+scissors
+key
+fish
+calculator
+flashlight
+lipstick
+tie
+drain
+manhole cover
+rooster
+comb
+traffic light
+glasses

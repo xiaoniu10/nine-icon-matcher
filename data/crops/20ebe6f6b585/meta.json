@@ -1,0 +1,14 @@
+{
+ "uid": "20ebe6f6b585",
+ "src": "D:\\Users\\18727\\Desktop\\PythonProject\\js--xiangmu\\四库极验\\captcha_images\\3d33505a0595a2af8eeee2d36c0eee01_22697212fd7948d5955a79eb01902eca.jpg",
+ "pic_hash": "22697212fd7948d5955a79eb01902eca",
+ "label": "tiger",
+ "cells": [
+  6,
+  7,
+  8,
+  9
+ ],
+ "joint_score": 3.883685,
+ "verified": false
+}

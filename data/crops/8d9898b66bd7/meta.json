@@ -1,0 +1,14 @@
+{
+ "uid": "8d9898b66bd7",
+ "src": "D:\\Users\\18727\\Desktop\\PythonProject\\js--xiangmu\\四库极验\\captcha_images\\09bbfebb551cbf4d27fe9012ab7f5c34_ad5565bb07f64e96bd8a2ed5f0c7cddf.jpg",
+ "pic_hash": "ad5565bb07f64e96bd8a2ed5f0c7cddf",
+ "label": "chair",
+ "cells": [
+  6,
+  7,
+  8,
+  9
+ ],
+ "joint_score": 5.225755,
+ "verified": false
+}

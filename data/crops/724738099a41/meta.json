@@ -1,0 +1,14 @@
+{
+ "uid": "724738099a41",
+ "src": "D:\\Users\\18727\\Desktop\\PythonProject\\js--xiangmu\\四库极验\\captcha_images\\f9b0de1116c604682dd387ca7f8483ad_aa5d283c75ee4d92b417acefe16e1cf5.jpg",
+ "pic_hash": "aa5d283c75ee4d92b417acefe16e1cf5",
+ "label": "deer",
+ "cells": [
+  4,
+  5,
+  6,
+  9
+ ],
+ "joint_score": 6.445263,
+ "verified": false
+}

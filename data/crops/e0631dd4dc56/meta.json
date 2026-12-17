@@ -1,0 +1,11 @@
+{
+ "uid": "e0631dd4dc56",
+ "src": "D:\\Users\\18727\\Desktop\\PythonProject\\js--xiangmu\\四库极验\\captcha_images\\78633fd5f6df97c72a058addb89a5c25_c354aaca9e1f496a9a1208df1183e82c.jpg",
+ "pic_hash": "c354aaca9e1f496a9a1208df1183e82c",
+ "label": "cat",
+ "cells": [
+  4
+ ],
+ "joint_score": 5.117417,
+ "verified": false
+}

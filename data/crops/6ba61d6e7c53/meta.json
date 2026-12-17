@@ -1,0 +1,14 @@
+{
+ "uid": "6ba61d6e7c53",
+ "src": "D:\\Users\\18727\\Desktop\\PythonProject\\js--xiangmu\\四库极验\\captcha_images\\8368ebc97e48495e6490410e582c84ef_b264cb99d0164b48af0a99e351b09e12.jpg",
+ "pic_hash": "b264cb99d0164b48af0a99e351b09e12",
+ "label": "rooster",
+ "cells": [
+  2,
+  3,
+  6,
+  9
+ ],
+ "joint_score": 10.382846,
+ "verified": false
+}

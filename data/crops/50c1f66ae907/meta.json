@@ -1,0 +1,13 @@
+{
+ "uid": "50c1f66ae907",
+ "src": "D:\\Users\\18727\\Desktop\\PythonProject\\js--xiangmu\\四库极验\\captcha_images\\47b21573d3f0312bfeeee1e4f9969c95_1cdf4ea9172d44d7818834918480edbc.jpg",
+ "pic_hash": "1cdf4ea9172d44d7818834918480edbc",
+ "label": "fork",
+ "cells": [
+  4,
+  5,
+  6
+ ],
+ "joint_score": 4.425463,
+ "verified": false
+}

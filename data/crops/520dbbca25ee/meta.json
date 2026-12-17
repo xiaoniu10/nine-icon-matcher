@@ -1,0 +1,14 @@
+{
+ "uid": "520dbbca25ee",
+ "src": "D:\\Users\\18727\\Desktop\\PythonProject\\js--xiangmu\\四库极验\\captcha_images\\0185dfddc01bf5eaa9c2a657dd087047_ba1cfecf07904a5f90bcd16824269b8d.jpg",
+ "pic_hash": "ba1cfecf07904a5f90bcd16824269b8d",
+ "label": "manhole cover",
+ "cells": [
+  2,
+  6,
+  7,
+  9
+ ],
+ "joint_score": 5.148426,
+ "verified": false
+}

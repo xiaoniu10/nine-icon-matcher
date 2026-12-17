@@ -1,0 +1,8 @@
+{
+  "dim": 256,
+  "version": "v3",
+  "architecture": "dual-encoder (prompt/cell resnet18) + match head",
+  "input": "344x384 nine-grid image (3x3 cells of 115px, prompt icon strip at bottom-left)",
+  "output": "selected cell indices (1-9) and pixel centers",
+  "selection": "fused score (cosine + match head) with largest-gap split"
+}

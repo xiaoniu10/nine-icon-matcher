@@ -1,0 +1,13 @@
+{
+ "uid": "cebc29a39542",
+ "src": "D:\\Users\\18727\\Desktop\\PythonProject\\js--xiangmu\\四库极验\\captcha_images\\b2cf63972ad303433937eb8d9a75268e_b7e66ef9f6b34292a371d3d574fc2b5c.jpg",
+ "pic_hash": "b7e66ef9f6b34292a371d3d574fc2b5c",
+ "label": "audio speaker",
+ "cells": [
+  6,
+  7,
+  8
+ ],
+ "joint_score": 3.667202,
+ "verified": false
+}

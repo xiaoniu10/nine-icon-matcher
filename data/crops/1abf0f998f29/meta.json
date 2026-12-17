@@ -1,0 +1,13 @@
+{
+ "uid": "1abf0f998f29",
+ "src": "D:\\Users\\18727\\Desktop\\PythonProject\\js--xiangmu\\四库极验\\captcha_images\\34f21165110b5aed2d9ee8505ff0dfa6_257d5be257714fd0b0e9dcd7946ef629.jpg",
+ "pic_hash": "257d5be257714fd0b0e9dcd7946ef629",
+ "label": "lamb",
+ "cells": [
+  1,
+  2,
+  9
+ ],
+ "joint_score": 3.479517,
+ "verified": false
+}
